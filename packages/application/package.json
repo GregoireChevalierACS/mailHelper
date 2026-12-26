@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "fast-check": "4.10.3",
-    "tsdown": "0.23.7",
+    "tsdown": "0.23.11",
     "vitest": "4.1.12"
   }
 }
